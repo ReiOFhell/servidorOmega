@@ -1,0 +1,2 @@
+# servidorOmega
+new server minecraft
